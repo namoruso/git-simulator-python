@@ -254,7 +254,7 @@ class PullRequestQueue:
         :raises ValueError: Si el PR no se encuentra o ya está fusionado
         """
         for pr in self.queue:
-            if str(pr.id) == pr_id and pr.status != "fusionado":
+            if str(pr.id) == pr_id and pr.status != "Fusionado":
                 pr.tags.append(tag)
                 return pr
         raise ValueError("PR no encontrado")
