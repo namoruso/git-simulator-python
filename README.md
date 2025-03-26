@@ -1,0 +1,3 @@
+- Nicola Amoruso 31.747.565
+- Jonathan Telles 32.323.265
+- Manuel Velazco 29.830.787
