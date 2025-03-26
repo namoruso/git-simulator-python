@@ -1,0 +1,15 @@
+{
+    "commands": {
+        "init": true,
+        "add": true,
+        "commit": true,
+        "status": true,
+        "log": true,
+        "branch": true,
+        "checkout": true,
+        "merge": true,
+        "remote set-url origin": true,
+        "pr": true
+    }
+
+}
